@@ -1,0 +1,93 @@
+#teelabs-logo {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    width: 120px;
+    height: auto;
+}
+
+#npopia-logo {
+    position: absolute;
+    top: 15px;
+    left: 150px;
+    width: 120px;
+    height: auto;
+}
+
+#rent-button {
+    position: absolute;
+    top: 90px;
+    left: 15px;
+    width: 120px;
+    height: auto;
+}
+
+.logo-button {
+    cursor: pointer;
+    background-color: transparent;
+}
+
+.logo-button img {
+    display: block;
+    width: 100%;
+}
+/**
+ * Shapespark bundle objects style
+ */
+#menu-bar-slide .ui-panel {
+    background-color: rgba(14, 142, 157, 0.7);
+    color: rgb(255, 179, 32);
+}
+
+#menu-bar-slide .ui-panel img {
+    filter: invert(20%) sepia(17%) saturate(4459%) hue-rotate(341deg) brightness(104%) contrast(101%);
+}
+
+#view-list #view-list-slide .ui-panel {
+    background-color: rgba(14, 142, 157, 0.7);
+    color: rgb(255, 255, 255);
+}
+
+.place-navigation {
+    margin-bottom: 4px;
+}
+
+#view-list #view-list-slide .ui-panel.place-button {
+    background-color: rgba(255, 179, 32, 0.7);
+    color: rgb(255, 255, 255);
+}
+
+/** Mobile */
+@media(max-width: 700px) {
+
+}
+
+@media screen and (max-width: 480px) and (orientation: portrait) {
+    #mobile-view-rotate {
+        align-items: center;
+        background-color: rgba(0, 0, 0, 0.5);
+        top: 0;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        position: fixed;
+        z-index: 200;
+    }
+
+    #mobile-view-rotate img {
+        height: auto;
+        width: 200px;
+    }
+
+    #mobile-view-rotate p {
+        color: rgb(255, 255, 255);
+        font-size: 10pt;
+        padding: 20px 0;
+        text-align: center !important;
+        margin-top: 0;
+        margin-bottom: 1rem;
+    }
+}
